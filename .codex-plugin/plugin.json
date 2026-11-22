@@ -1,6 +1,6 @@
 {
   "name": "app-6aaf492c36c0819186ce01545983493f",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Manage content on your existing pixfort WordPress website using everyday instructions, with no coding required.",
   "author": {
     "name": "pixfort",
@@ -16,7 +16,7 @@
     "demo-content"
   ],
   "skills": "./skills/",
-  "mcpServers": "./.mcp.json",
+  "mcpServers": "./.mcp.codex.json",
   "interface": {
     "displayName": "pixfort",
     "shortDescription": "Manage your WordPress website",
@@ -33,7 +33,6 @@
     "privacyPolicyURL": "https://pixfort.com/privacy-policy",
     "termsOfServiceURL": "https://pixfort.com/terms",
     "logo": "./assets/logo.svg",
-    "logoDark": "./assets/logo-dark.svg",
     "composerIcon": "./assets/logo.svg",
     "defaultPrompt": [
       "List the WordPress websites connected to my pixfort account.",
@@ -101,7 +100,7 @@
         "demo_recording_url": "https://theme.assets.pixfort.com/media/ai/codex-pixfort-plugin-1.mp4"
       },
       "publication": {
-        "release_notes": "1.0.4: Reuse the existing readable SVG logo for directory and composer icons across clients. Remove unused PNG branding assets. Keep the Productivity listing, shared skills, and MCP functionality unchanged."
+        "release_notes": "1.0.5: Keep only directory-allowed files in the repository: move maintainer tooling out, drop the unused dark SVG logo, and rename the Codex and Cursor MCP configuration to .mcp.codex.json. Skills and MCP functionality are unchanged."
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "name": "pixfort",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Manage content on your existing pixfort WordPress website using everyday instructions, with no coding required.",
   "keywords": [
     "pixfort",
@@ -10,7 +10,7 @@
     "demo-content"
   ],
   "skills": "./skills/",
-  "mcpServers": "./.mcp.json",
+  "mcpServers": "./.mcp.codex.json",
   "author": {
     "name": "pixfort"
   },
