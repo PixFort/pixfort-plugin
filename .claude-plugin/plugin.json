@@ -1,6 +1,6 @@
 {
   "name": "pixfort",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "description": "Manage content on your existing pixfort WordPress website using everyday instructions, with no coding required.",
   "keywords": [
     "pixfort",
@@ -21,7 +21,7 @@
     "email": "contact@pixfort.com",
     "url": "https://pixfort.com"
   },
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://github.com/PixFort/pixfort-plugin#readme",
   "supportUrl": "https://pixfort.com/item-support",
   "privacyPolicyUrl": "https://pixfort.com/privacy-policy",
