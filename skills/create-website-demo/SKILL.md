@@ -11,7 +11,7 @@ Build a coherent website on the user's selected pixfort site. This workflow crea
 
 ## Establish the brief and target
 
-Discover the installed pixfort namespace, list connected sites, resolve the intended site, and verify compatibility with `pixfort_get_site_status`. For connection problems use the sibling [connect-sites skill](../connect-sites/SKILL.md). Keep the returned `site_id` explicit on site-scoped calls.
+Discover the available pixfort tool namespace, list connected sites, resolve the intended site, and verify compatibility with `pixfort_get_site_status`. For connection problems use the sibling [connect-sites skill](../connect-sites/SKILL.md). Keep the returned `site_id` explicit on site-scoped calls.
 
 Use the supplied business, audience, language, visual direction, and requested pages. Ask only for missing details that materially affect the result, especially an ambiguous target site. Infer an appropriate sitemap when none was supplied and state it before building. A useful small business starting point is Home, About, Services, and Contact; adapt the pages and amount of content to the brief.
 

@@ -23,38 +23,11 @@ You will need:
 - Elementor for the page-builder workflows.
 - WordPress administrator access to approve the site's connection.
 
-The plugin uses pixfort's hosted MCP server. No local server or manually supplied API key is needed. Localhost and private-network sites cannot be connected to the public service.
-
-## Installation
-
-Choose your client below. If pixfort is not listed in your client's marketplace yet, use the Claude Code repository installation.
-
-### Cursor
-
-1. Open **Customize** in the Cursor sidebar and search for **pixfort** in the [Cursor Marketplace](https://cursor.com/marketplace).
-2. Select **Install** and choose whether to use it for your project or your user account.
-3. Follow the pixfort sign-in prompt to authorize your account.
-
-### Claude Code
-
-Run these commands in your terminal:
-
-```sh
-claude plugin marketplace add PixFort/pixfort-plugin
-claude plugin install pixfort@pixfort
-```
-
-Start a new Claude Code session. Open `/mcp` and complete pixfort account authorization, then run `/pixfort:connect-sites` to get started.
-
-### ChatGPT and Codex
-
-1. Open your client's plugin directory and search for **pixfort**.
-2. Install the plugin and follow the pixfort sign-in prompt.
-3. Run the `connect-sites` setup skill, or ask: “Check my connected pixfort websites and help me get started.”
+The plugin uses pixfort's hosted MCP server, so there is nothing to run on your own computer. Localhost and private-network sites cannot be connected to the public service.
 
 ## Connect your WordPress website
 
-After authorizing your pixfort account, connect the website you want to work on:
+When your AI assistant first uses the plugin, it asks you to sign in to your pixfort account. Then connect the website you want to work on:
 
 1. Open [pixfort connected sites](https://pixfort.com/mcp-sites) and sign in to your pixfort account.
 2. Choose **Connect your website** and enter your public HTTPS WordPress site URL.
@@ -98,7 +71,7 @@ The plugin includes these skills, which your assistant can use as needed:
 ## Need help?
 
 - **No websites appear:** connect your site at [pixfort connected sites](https://pixfort.com/mcp-sites), then ask the assistant to check again.
-- **Sign-in is required:** reconnect your pixfort account through your client's plugin or MCP settings.
+- **Sign-in is required:** sign in to your pixfort account again when your AI assistant asks.
 - **Your site is incompatible:** update pixfort Theme and pixfort Core, and make sure Elementor is available for page-builder tasks.
 
 For account, subscription, or website support, visit [pixfort support](https://pixfort.com/item-support). Learn more about the [pixfort Theme subscription](https://pixfort.com/theme/).

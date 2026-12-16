@@ -1,19 +1,8 @@
 .idea
-/node_modules
-package-lock.json
 
-
-# OS generated files #
-######################
+# OS generated files
 .DS_Store
 .DS_Store?
 .Trashes
 ehthumbs.db
 Thumbs.db
-
-# Internal maintainer documents belong outside this public repository.
-/docs/claude-submission.md
-/docs/tool-annotations.json
-
-# Maintainer tooling stays local: the Claude directory refuses scripts from unverified orgs.
-/scripts/
